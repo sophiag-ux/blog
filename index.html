@@ -1,0 +1,474 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>|💜​🩵​ Entre sonhos & momentos💜​🩵​</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #e999e9, #e9e6ff);
+      color: #333;
+      line-height: 1.7;
+    }
+
+    header {
+      background: linear-gradient(120deg, #ca6161, #800080, #1818ad);
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+      box-shadow: 0 4px 15px #0003;
+    }
+
+    .brand {
+      font-size: 36px;
+      margin-bottom: 10px;
+      letter-spacing: 1px;
+    }
+
+    .tagline {
+      margin-bottom: 25px;
+      font-size: 16px;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      padding: 10px 20px;
+      border-radius: 25px;
+      transition: 0.3s;
+      font-weight: bold;
+    }
+
+    nav a:hover,
+    nav a[aria-current="page"] {
+      background-color: white;
+      color: #aa08aa;
+      transform: translateY(-3px);
+    }
+
+    main {
+      max-width: 1150px;
+      margin: 40px auto;
+      padding: 20px;
+    }
+
+    .hero {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 35px;
+      background-color: white;
+      padding: 35px;
+      border-radius: 20px;
+      box-shadow: 0 5px 18px #0002;
+      margin-bottom: 40px;
+      border-left: 7px solid #800080;
+      transition: 0.3s;
+    }
+
+    .hero:hover {
+      box-shadow: 0 8px 22px #80008033;
+    }
+
+    .hero div {
+      flex: 1;
+    }
+
+    .hero h2 {
+      color: #800080;
+      font-size: 38px;
+      margin-bottom: 18px;
+    }
+
+    .kicker {
+      color: #b22222;
+      font-weight: bold;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      margin-bottom: 15px;
+      text-align: justify;
+    }
+
+    .hero img {
+      width: 38%;
+      max-height: 420px;
+      object-fit: cover;
+      border-radius: 18px;
+      box-shadow: 0 4px 12px #0002;
+      transition: 0.4s;
+    }
+
+    .hero img:hover {
+      transform: scale(1.03);
+    }
+
+    .pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 22px;
+    }
+
+    .pill {
+      background: linear-gradient(120deg, #b22222, #800080);
+      color: white;
+      padding: 10px 20px;
+      border-radius: 25px;
+      font-size: 14px;
+      font-weight: bold;
+      transition: 0.3s;
+      box-shadow: 0 3px 8px #0002;
+    }
+
+    .pill:hover {
+      background: #000080;
+      transform: translateY(-5px);
+    }
+
+    .section-title {
+      color: #800080;
+      text-align: center;
+      font-size: 30px;
+      margin: 45px 0 25px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 25px;
+    }
+
+    .card {
+      background-color: white;
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: 0 5px 15px #0002;
+      transition: 0.3s;
+      border-bottom: 5px solid #800080;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 8px 20px #80008033;
+    }
+
+    .card img {
+      width: 100%;
+      height: 230px;
+      object-fit: cover;
+      transition: 0.4s;
+    }
+
+    .card img:hover {
+      transform: scale(1.04);
+    }
+
+    .card-content {
+      padding: 22px;
+    }
+
+    .card h3 {
+      color: #800080;
+      font-size: 22px;
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      text-align: justify;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+      margin-top: 25px;
+    }
+
+    .gallery img {
+      width: 100%;
+      height: 210px;
+      object-fit: cover;
+      border-radius: 15px;
+      box-shadow: 0 4px 12px #0002;
+      transition: 0.4s;
+      cursor: pointer;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 8px 18px #80008055;
+    }
+
+    main > p {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    footer {
+      background: linear-gradient(120deg, #b22222, #800080, #000080);
+      color: white;
+      text-align: center;
+      padding: 30px 20px;
+      margin-top: 50px;
+    }
+
+    footer p {
+      margin: 5px;
+    }
+
+    @media (max-width: 900px) {
+      .gallery {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .cards {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 768px) {
+      .brand {
+        font-size: 27px;
+      }
+
+      .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 25px;
+      }
+
+      .hero h2 {
+        font-size: 30px;
+      }
+
+      .hero img {
+        width: 100%;
+        max-height: 350px;
+      }
+
+      .hero p {
+        text-align: left;
+      }
+
+      .pills {
+        justify-content: center;
+      }
+
+      .cards {
+        grid-template-columns: 1fr;
+      }
+
+      .gallery {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      nav {
+        gap: 8px;
+      }
+
+      nav a {
+        padding: 8px 12px;
+        font-size: 14px;
+      }
+    }
+
+    @media (max-width: 450px) {
+      .gallery {
+        grid-template-columns: 1fr;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1 class="brand">💜​🩵​Entre sonhos & momentos💜​🩵​</h1>
+
+  <p class="tagline">
+    💜​​Um pedacinho do meu mundo, das minhas paixões e dos meus planos.​🩵​
+  </p>
+
+  <nav aria-label="Menu principal">
+    <a href="index.html" aria-current="page">Início</a>
+    <a href="curriculo.html">Currículo</a>
+    <a href="hobbies.html">Hobbies</a>
+    <a href="culinaria.html">Culinária</a>
+    <a href="planos.html">Planos</a>
+  </nav>
+</header>
+
+<main>
+
+  <section class="hero">
+
+    <div>
+      <p class="kicker">❣️​Prazer soso, esse é o meu cantinho❣️​</p>
+
+      <h2>🐍​Quem sou eu?🐍​</h2>
+
+      <p>
+        Sou uma pessoa cheia de sonhos, sentimentos e vontade de viver coisas incríveis.
+        Gosto de descobrir coisas novas, aproveitar os pequenos momentos e estar perto
+        das pessoas que fazem a vida ficar mais leve e especial. Tenho meus próprios
+        jeitinhos, minhas qualidades, meus defeitos e uma personalidade que me torna única.
+      </p>
+
+      <p>
+        Adoro praticar esportes, como tênis, handebol e três tambores, pois cada um
+        deles me proporciona experiências diferentes e momentos que quero guardar
+        na memória. Também tenho sonhos para o meu futuro e desejo construir uma
+        história da qual eu possa me orgulhar, sempre aprendendo, crescendo e me
+        tornando uma versão melhor de mim mesma.
+      </p>
+
+      <p>
+        Acredito que são os pequenos detalhes que tornam a vida bonita: uma boa
+        conversa, uma risada inesperada, uma lembrança especial ou estar ao lado
+        de quem amo. Sou alguém que ainda tem muito para descobrir sobre si mesma,
+        muitos lugares para conhecer e muitos sonhos para realizar.
+      </p>
+
+      <p>
+        No fim, sou uma mistura de sonhos, emoções, momentos e experiências.
+        Estou em constante mudança, aprendendo com cada fase da vida e escrevendo
+        minha própria história, uma página de cada vez.
+      </p>
+
+      <div class="pills">
+        <span class="pill">Vermelho</span>
+        <span class="pill">Azul</span>
+        <span class="pill">Roxo</span>
+        <span class="pill">Esportes</span>
+        <span class="pill">Animais</span>
+        <span class="pill">Novas experiências</span>
+      </div>
+    </div>
+
+    <img src="merida.jpg"
+         alt="Foto pessoal usando roupa de tênis">
+
+  </section>
+
+  <h2 class="section-title">🌸​Algumas coisas que fazem parte de mim🌸​</h2>
+
+  <section class="cards">
+
+    <article class="card">
+      <img src="raquete rosa.jpg"
+           alt="Raquete de tênis e acessórios">
+
+      <div class="card-content">
+        <h3>Esportes</h3>
+
+        <p>
+          O tênis, o handebol e os três tambores fazem parte dos meus
+          interesses e me ensinam sobre dedicação e persistência.
+        </p>
+      </div>
+    </article>
+
+    <article class="card">
+      <img src="cortes.jpg"
+           alt="Livros em uma livraria">
+
+      <div class="card-content">
+        <h3>Descobertas</h3>
+
+        <p>
+          Gosto de conhecer coisas novas, explorar ideias e guardar
+          lembranças dos momentos especiais.
+        </p>
+      </div>
+    </article>
+
+    <article class="card">
+      <img src="azul.jpg"
+           alt="Unhas decoradas em tons de vermelho">
+
+      <div class="card-content">
+        <h3>Meu estilo</h3>
+
+        <p>
+          Beleza, cuidados pessoais e pequenos detalhes também são
+          formas de expressar minha personalidade.
+        </p>
+      </div>
+    </article>
+
+  </section>
+
+  <h2 class="section-title">Um mural de momentos</h2>
+
+  <p>
+    Fotos de coisas que gosto, experiências e detalhes do meu dia a dia.
+  </p>
+
+  <div class="gallery">
+
+    <img src="onça.jpg" alt="Quadra de tênis">
+
+    <img src="preto.jpg" alt="Cabelo preto longo">
+
+    <img src="ruivo3.jpg" alt="Cabelo ruivo ondulado">
+
+    <img src="lola.jpg" alt="Produtos para cuidados com o cabelo">
+
+    <img src="sacolas.jpg" alt="Roupas de compras">
+
+    <img src="celular.png" alt="Celular novo na caixa">
+
+    <img src="sushi.jpg" alt="Prato de sushi">
+
+    <img src="churrasco.png" alt="Churrasco servido em uma tábua">
+
+    <img src="bebidas.png" alt="Carrinho de compras com bebidas">
+
+    <img src="veterinaria.png"
+         alt="Profissional cuidando de uma cobra em ambiente veterinário">
+
+    <img src="estudos.png" alt="Caderno e materiais de estudo">
+
+    <img src="raquete-tenis.png" alt="Raquete de tênis">
+
+  </div>
+
+</main>
+
+<footer>
+  <p><strong>Entre sonhos & momentos</strong></p>
+
+  <p>
+    Feito com carinho, criatividade e minhas cores favoritas:
+    vermelho, azul e roxo.
+  </p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,458 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Planos | 💭​Entre sonhos & momentos💭​</title>
+
+  <style>
+    /* CONFIGURAÇÕES GERAIS */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #f8f0f8, #e9e6ff);
+      color: #333;
+      line-height: 1.7;
+    }
+
+    /* CABEÇALHO */
+    header {
+      background: linear-gradient(120deg, #b22222, #800080, #000080);
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+      box-shadow: 0 4px 15px #0003;
+    }
+
+    .brand {
+      font-size: 36px;
+      margin-bottom: 10px;
+      letter-spacing: 1px;
+    }
+
+    .tagline {
+      margin-bottom: 25px;
+      font-size: 16px;
+    }
+
+    /* MENU */
+    nav {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      padding: 10px 20px;
+      border-radius: 25px;
+      transition: 0.3s;
+      font-weight: bold;
+    }
+
+    nav a:hover,
+    nav a[aria-current="page"] {
+      background-color: white;
+      color: #800080;
+      transform: translateY(-3px);
+    }
+
+    /* CONTEÚDO PRINCIPAL */
+    main {
+      max-width: 1150px;
+      margin: 40px auto;
+      padding: 20px;
+    }
+
+    .hero {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 35px;
+      background-color: white;
+      padding: 35px;
+      border-radius: 20px;
+      box-shadow: 0 5px 18px #0002;
+      margin-bottom: 40px;
+      border-left: 7px solid #800080;
+      transition: 0.3s;
+    }
+
+    .hero:hover {
+      box-shadow: 0 8px 22px #80008033;
+    }
+
+    .hero div {
+      flex: 1;
+    }
+
+    .hero h2 {
+      color: #800080;
+      font-size: 38px;
+      margin-bottom: 15px;
+    }
+
+    .kicker {
+      color: #b22222;
+      font-weight: bold;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      margin-bottom: 15px;
+      text-align: justify;
+    }
+
+    .hero img {
+      width: 40%;
+      max-height: 350px;
+      object-fit: cover;
+      border-radius: 18px;
+      box-shadow: 0 4px 12px #0002;
+      transition: 0.4s;
+    }
+
+    .hero img:hover {
+      transform: scale(1.03);
+    }
+
+    .panel {
+      background-color: white;
+      padding: 35px;
+      border-radius: 20px;
+      box-shadow: 0 5px 18px #0002;
+      margin-top: 35px;
+      border-top: 6px solid #b22222;
+      transition: 0.3s;
+    }
+
+    .panel:hover {
+      box-shadow: 0 8px 20px #80008033;
+    }
+
+    .panel h2 {
+      text-align: center;
+      color: #800080;
+      font-size: 28px;
+      margin-bottom: 25px;
+    }
+
+    .panel p {
+      text-align: justify;
+      margin-bottom: 15px;
+    }
+
+    .panel ul {
+      padding-left: 25px;
+    }
+
+    .panel li {
+      margin-bottom: 12px;
+      padding-left: 5px;
+    }
+
+    .panel li::marker {
+      color: #800080;
+    }
+
+    .pills {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 15px;
+      margin-top: 25px;
+    }
+
+    .pill {
+      background: linear-gradient(120deg, #b22222, #800080);
+      color: white;
+      padding: 12px 22px;
+      border-radius: 25px;
+      font-size: 14px;
+      font-weight: bold;
+      box-shadow: 0 3px 8px #0002;
+      transition: 0.3s;
+    }
+
+    .pill:hover {
+      background: #000080;
+      transform: translateY(-5px);
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 25px;
+      margin-top: 40px;
+    }
+
+    .card {
+      background-color: white;
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: 0 5px 15px #0002;
+      border-bottom: 5px solid #800080;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 8px 20px #80008033;
+    }
+
+    .card img {
+      width: 100%;
+      height: 230px;
+      object-fit: cover;
+      transition: 0.4s;
+    }
+
+    .card img:hover {
+      transform: scale(1.04);
+    }
+
+    .card-content {
+      padding: 22px;
+    }
+
+    .card h3 {
+      color: #800080;
+      font-size: 21px;
+      margin-bottom: 12px;
+    }
+
+    .card p {
+      text-align: justify;
+    }
+
+    footer {
+      background: linear-gradient(120deg, #b22222, #800080, #000080);
+      color: white;
+      text-align: center;
+      padding: 30px 20px;
+      margin-top: 50px;
+    }
+
+    footer p {
+      margin: 5px;
+    }
+
+    @media (max-width: 900px) {
+      .cards {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 768px) {
+      .brand {
+        font-size: 27px;
+      }
+
+      .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 25px;
+      }
+
+      .hero h2 {
+        font-size: 30px;
+      }
+
+      .hero img {
+        width: 100%;
+        max-height: 300px;
+      }
+
+      .hero p {
+        text-align: left;
+      }
+
+      .cards {
+        grid-template-columns: 1fr;
+      }
+
+      nav {
+        gap: 8px;
+      }
+
+      nav a {
+        padding: 8px 12px;
+        font-size: 14px;
+      }
+
+      .panel {
+        padding: 25px 18px;
+      }
+
+      .panel h2 {
+        font-size: 24px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1 class="brand">Entre sonhos & momentos</h1>
+
+  <p class="tagline">
+    Um pedacinho do meu mundo, das minhas paixões e dos meus planos.
+  </p>
+
+  <nav aria-label="Menu principal">
+    <a href="index.html">Início</a>
+    <a href="curriculo.html">Currículo</a>
+    <a href="hobbies.html">Hobbies</a>
+    <a href="culinaria.html">Culinária</a>
+    <a href="planos.html" aria-current="page">Planos</a>
+  </nav>
+</header>
+
+<main>
+
+  <section class="hero">
+
+    <div>
+      <p class="kicker">O futuro que quero construir</p>
+
+      <h2>Meus planos</h2>
+
+      <p>
+        Tenho sonhos e objetivos que quero alcançar com dedicação.
+        Sei que cada passo, mesmo pequeno, pode me ajudar a aprender
+        e me aproximar do futuro que imagino.
+      </p>
+    </div>
+
+    <img src="veterinaria.png"
+         alt="Profissional veterinária cuidando de um animal">
+
+  </section>
+
+  <section class="panel">
+
+    <h2>Planos pessoais</h2>
+
+    <ul>
+      <li>Continuar aprendendo e conhecendo melhor a mim mesma.</li>
+
+      <li>Viver novas experiências e conhecer lugares diferentes.</li>
+
+      <li>Guardar boas lembranças com as pessoas importantes para mim.</li>
+
+      <li>Continuar praticando os esportes de que gosto.</li>
+
+      <li>Desenvolver confiança, responsabilidade e independência.</li>
+    </ul>
+
+  </section>
+
+  <section class="panel">
+
+    <h2>Planos profissionais: Medicina Veterinária</h2>
+
+    <p>
+      Um dos meus objetivos para o futuro é seguir na área de Medicina
+      Veterinária. Tenho interesse em aprender sobre os animais,
+      seus cuidados, sua saúde e seu bem-estar. Quero estudar,
+      conhecer diferentes áreas da profissão e descobrir como
+      posso contribuir para a vida dos animais.
+    </p>
+
+    <p>
+      Para chegar lá, pretendo concluir meus estudos, pesquisar
+      sobre a graduação, me dedicar às matérias escolares e
+      buscar oportunidades de aprender mais sobre essa profissão.
+    </p>
+
+    <div class="pills">
+      <span class="pill">Estudar</span>
+      <span class="pill">Aprender sobre animais</span>
+      <span class="pill">Cuidar</span>
+      <span class="pill">Construir meu futuro</span>
+    </div>
+
+  </section>
+
+  <section class="cards">
+
+    <article class="card">
+
+      <img src="veterinaria.png"
+           alt="Atividade de cuidado veterinário">
+
+      <div class="card-content">
+        <h3>Amor pelos animais​🐾​🤍​</h3>
+
+        <p>
+          Quero conhecer melhor as necessidades dos animais
+          e a importância do cuidado responsável.
+        </p>
+      </div>
+
+    </article>
+
+    <article class="card">
+
+      <img src="estudos.png"
+           alt="Materiais de estudo">
+
+      <div class="card-content">
+        <h3>​📚​Dedicação aos estudos​📚​</h3>
+
+        <p>
+          O conhecimento será uma parte importante da minha
+          caminhada até a profissão que desejo.
+        </p>
+      </div>
+
+    </article>
+
+    <article class="card">
+
+      <img src="livraria.png"
+           alt="Livraria cheia de livros">
+
+      <div class="card-content">
+        <h3>​💌​Novas descobertas​💌​</h3>
+
+        <p>
+          Quero continuar explorando interesses, aprendendo
+          e encontrando oportunidades para crescer.
+        </p>
+      </div>
+
+    </article>
+
+  </section>
+ 
+</main>
+
+<footer>
+  <p><strong>​💭​Entre sonhos & momentos​💭​</strong></p>
+
+  <p>
+    Feito com carinho, criatividade e minhas cores favoritas:
+    vermelho, azul e roxo.
+  </p>
+</footer>
+
+
+</body>
+</html>
